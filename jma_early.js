@@ -3,10 +3,172 @@
    A FORECAST OF POSSIBILITY, not an observation and not a warning:
    JMA is saying it may issue a 警報 in the stated window. */
 const JMA_EARLY = {
- "areas": {},
- "generatedAt": "2026-12-14T23:27:20+00:00",
+ "areas": {
+  "050010": {
+   "kinds": [
+    {
+     "el": "wind",
+     "en": "Wind / snowstorm",
+     "hits": [
+      {
+       "at": "2026-12-17T12:00:00+09:00",
+       "dur": "PT12H",
+       "rank": "中",
+       "when": "１７日１２時から２４時"
+      }
+     ],
+     "jp": "風（風雪）",
+     "unknown": false
+    }
+   ],
+   "name": "沿岸",
+   "office": "秋田地方気象台",
+   "report": "2026-12-15T17:00:00+09:00",
+   "text": "沿岸では、１７日までの期間内に、暴風（暴風雪）警報を発表する可能性がある。",
+   "worst": "中"
+  },
+  "060030": {
+   "kinds": [
+    {
+     "el": "wind",
+     "en": "Wind / snowstorm",
+     "hits": [
+      {
+       "at": "2026-12-17T12:00:00+09:00",
+       "dur": "PT12H",
+       "rank": "中",
+       "when": "１７日１２時から２４時"
+      }
+     ],
+     "jp": "風（風雪）",
+     "unknown": false
+    }
+   ],
+   "name": "庄内",
+   "office": "山形地方気象台",
+   "report": "2026-12-15T17:00:00+09:00",
+   "text": "庄内では、１７日までの期間内に、暴風（暴風雪）警報を発表する可能性がある。",
+   "worst": "中"
+  },
+  "150010": {
+   "kinds": [
+    {
+     "el": "wind",
+     "en": "Wind / snowstorm",
+     "hits": [
+      {
+       "at": "2026-12-17T12:00:00+09:00",
+       "dur": "PT12H",
+       "rank": "中",
+       "when": "１７日１２時から２４時"
+      }
+     ],
+     "jp": "風（風雪）",
+     "unknown": false
+    }
+   ],
+   "name": "下越",
+   "office": "新潟地方気象台",
+   "report": "2026-12-15T17:00:00+09:00",
+   "text": "下越では、１７日までの期間内に、暴風（暴風雪）警報を発表する可能性がある。",
+   "worst": "中"
+  },
+  "150020": {
+   "kinds": [
+    {
+     "el": "wind",
+     "en": "Wind / snowstorm",
+     "hits": [
+      {
+       "at": "2026-12-17T12:00:00+09:00",
+       "dur": "PT12H",
+       "rank": "中",
+       "when": "１７日１２時から２４時"
+      }
+     ],
+     "jp": "風（風雪）",
+     "unknown": false
+    }
+   ],
+   "name": "中越",
+   "office": "新潟地方気象台",
+   "report": "2026-12-15T17:00:00+09:00",
+   "text": "中越では、１７日までの期間内に、暴風（暴風雪）警報を発表する可能性がある。",
+   "worst": "中"
+  },
+  "150030": {
+   "kinds": [
+    {
+     "el": "wind",
+     "en": "Wind / snowstorm",
+     "hits": [
+      {
+       "at": "2026-12-17T12:00:00+09:00",
+       "dur": "PT12H",
+       "rank": "中",
+       "when": "１７日１２時から２４時"
+      }
+     ],
+     "jp": "風（風雪）",
+     "unknown": false
+    }
+   ],
+   "name": "上越",
+   "office": "新潟地方気象台",
+   "report": "2026-12-15T17:00:00+09:00",
+   "text": "上越では、１７日までの期間内に、暴風（暴風雪）警報を発表する可能性がある。",
+   "worst": "中"
+  },
+  "150040": {
+   "kinds": [
+    {
+     "el": "wind",
+     "en": "Wind / snowstorm",
+     "hits": [
+      {
+       "at": "2026-12-17T12:00:00+09:00",
+       "dur": "PT12H",
+       "rank": "中",
+       "when": "１７日１２時から２４時"
+      }
+     ],
+     "jp": "風（風雪）",
+     "unknown": false
+    }
+   ],
+   "name": "佐渡",
+   "office": "新潟地方気象台",
+   "report": "2026-12-15T17:00:00+09:00",
+   "text": "佐渡では、１７日までの期間内に、暴風（暴風雪）警報を発表する可能性がある。",
+   "worst": "中"
+  },
+  "160010": {
+   "kinds": [
+    {
+     "el": "wind",
+     "en": "Wind / snowstorm",
+     "hits": [
+      {
+       "at": "2026-12-17T12:00:00+09:00",
+       "dur": "PT12H",
+       "rank": "中",
+       "when": "１７日１２時から２４時"
+      }
+     ],
+     "jp": "風（風雪）",
+     "unknown": false
+    }
+   ],
+   "name": "東部",
+   "office": "富山地方気象台",
+   "report": "2026-12-15T17:00:00+09:00",
+   "text": "東部では、１７日までの期間内に、暴風（暴風雪）警報を発表する可能性がある。",
+   "worst": "中"
+  }
+ },
+ "generatedAt": "2026-12-15T17:01:42+00:00",
  "offices": 56,
  "officesFailed": 0,
  "product": "早期注意情報（明後日まで）",
- "reportDatetime": "2026-12-15T07:00:00+09:00"
+ "reportDatetime": "2026-12-15T17:00:00+09:00"
 };
