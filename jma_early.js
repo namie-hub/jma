@@ -3,57 +3,10 @@
    A FORECAST OF POSSIBILITY, not an observation and not a warning:
    JMA is saying it may issue a 警報 in the stated window. */
 const JMA_EARLY = {
- "areas": {
-  "474010": {
-   "kinds": [
-    {
-     "el": "wave",
-     "en": "High waves",
-     "hits": [
-      {
-       "at": "2026-12-20T18:00:00+09:00",
-       "dur": "PT6H",
-       "rank": "中",
-       "when": "２０日１８時から２４時"
-      }
-     ],
-     "jp": "波",
-     "unknown": false
-    }
-   ],
-   "name": "石垣島地方",
-   "office": "石垣島地方気象台",
-   "report": "2026-12-20T17:00:00+09:00",
-   "text": "石垣島地方では、２０日までの期間内に、波浪警報を発表する可能性がある。",
-   "worst": "中"
-  },
-  "474020": {
-   "kinds": [
-    {
-     "el": "wave",
-     "en": "High waves",
-     "hits": [
-      {
-       "at": "2026-12-20T18:00:00+09:00",
-       "dur": "PT6H",
-       "rank": "中",
-       "when": "２０日１８時から２４時"
-      }
-     ],
-     "jp": "波",
-     "unknown": false
-    }
-   ],
-   "name": "与那国島地方",
-   "office": "石垣島地方気象台",
-   "report": "2026-12-20T17:00:00+09:00",
-   "text": "与那国島地方では、２０日までの期間内に、波浪警報を発表する可能性がある。",
-   "worst": "中"
-  }
- },
- "generatedAt": "2026-12-20T18:48:59+00:00",
- "offices": 3,
+ "areas": {},
+ "generatedAt": "2026-12-20T22:19:09+00:00",
+ "offices": 56,
  "officesFailed": 0,
  "product": "早期注意情報（明後日まで）",
- "reportDatetime": "2026-12-20T21:00:00+09:00"
+ "reportDatetime": "2026-12-21T07:00:00+09:00"
 };
