@@ -4,9 +4,9 @@
    JMA is saying it may issue a 警報 in the stated window. */
 const JMA_EARLY = {
  "areas": {},
- "generatedAt": "2026-12-21T17:51:51+00:00",
- "offices": 4,
+ "generatedAt": "2026-12-22T00:27:13+00:00",
+ "offices": 56,
  "officesFailed": 0,
  "product": "早期注意情報（明後日まで）",
- "reportDatetime": "2026-12-21T22:00:00+09:00"
+ "reportDatetime": "2026-12-22T08:00:00+09:00"
 };
