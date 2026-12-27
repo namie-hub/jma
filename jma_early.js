@@ -221,9 +221,9 @@ const JMA_EARLY = {
    "worst": "中"
   }
  },
- "generatedAt": "2026-12-27T09:26:03+00:00",
+ "generatedAt": "2026-12-27T16:37:27+00:00",
  "offices": 56,
  "officesFailed": 0,
  "product": "早期注意情報（明後日まで）",
- "reportDatetime": "2026-12-27T17:00:00+09:00"
+ "reportDatetime": "2026-12-27T20:00:00+09:00"
 };
