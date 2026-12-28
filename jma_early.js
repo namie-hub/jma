@@ -3,69 +3,10 @@
    A FORECAST OF POSSIBILITY, not an observation and not a warning:
    JMA is saying it may issue a 警報 in the stated window. */
 const JMA_EARLY = {
- "areas": {
-  "016010": {
-   "kinds": [
-    {
-     "el": "snow",
-     "en": "Heavy snow",
-     "hits": [
-      {
-       "at": "2026-12-30T00:00:00+09:00",
-       "dur": "PT12H",
-       "rank": "中",
-       "when": "３０日００時から１２時"
-      },
-      {
-       "at": "2026-12-30T12:00:00+09:00",
-       "dur": "PT12H",
-       "rank": "中",
-       "when": "３０日１２時から２４時"
-      }
-     ],
-     "jp": "雪",
-     "unknown": false
-    }
-   ],
-   "name": "石狩地方",
-   "office": "札幌管区気象台",
-   "report": "2026-12-28T17:00:00+09:00",
-   "text": "石狩地方では、３０日までの期間内に、大雪警報を発表する可能性がある。",
-   "worst": "中"
-  },
-  "016020": {
-   "kinds": [
-    {
-     "el": "snow",
-     "en": "Heavy snow",
-     "hits": [
-      {
-       "at": "2026-12-30T00:00:00+09:00",
-       "dur": "PT12H",
-       "rank": "中",
-       "when": "３０日００時から１２時"
-      },
-      {
-       "at": "2026-12-30T12:00:00+09:00",
-       "dur": "PT12H",
-       "rank": "中",
-       "when": "３０日１２時から２４時"
-      }
-     ],
-     "jp": "雪",
-     "unknown": false
-    }
-   ],
-   "name": "空知地方",
-   "office": "札幌管区気象台",
-   "report": "2026-12-28T17:00:00+09:00",
-   "text": "空知地方では、３０日までの期間内に、大雪警報を発表する可能性がある。",
-   "worst": "中"
-  }
- },
- "generatedAt": "2026-12-28T08:00:53+00:00",
- "offices": 56,
+ "areas": {},
+ "generatedAt": "2026-12-28T18:56:52+00:00",
+ "offices": 2,
  "officesFailed": 0,
  "product": "早期注意情報（明後日まで）",
- "reportDatetime": "2026-12-28T17:00:00+09:00"
+ "reportDatetime": "2026-12-28T21:00:00+09:00"
 };
